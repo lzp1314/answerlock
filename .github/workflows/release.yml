@@ -1,0 +1,91 @@
+name: 发布 Release（tag 触发）
+
+# 用法：本地把 master 推到 GitHub 后，打一个 v* 标签推上去，本工作流自动跑：
+#   1) 从 version.json 读版本号、sha256
+#   2) 从 Gitee raw 下载 APK（raw 直链无缓存，最快）
+#   3) 逐字节校验 sha256，不符立刻失败，绝不发布坏包
+#   4) 用仓库自带的 GITHUB_TOKEN 建 Release 并上传 APK —— 不需要任何 PAT，不会过期
+# 产物地址形如 https://github.com/lzp1314/answerlock/releases/download/vX.Y/answerlock-vX.Y.apk
+# 这个地址写进 version.json 的 apkFallback，作为 Gitee Release 挂了时的备用。
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 读取清单并核对 tag
+        id: meta
+        run: |
+          set -e
+          VERSION=$(python3 -c "import json;print(json.load(open('version.json',encoding='utf-8'))['version'])")
+          SHA=$(python3 -c "import json;print(json.load(open('version.json',encoding='utf-8'))['sha256'])")
+          TAG="${GITHUB_REF_NAME#v}"
+          echo "清单版本: $VERSION / tag: $TAG"
+          if [ "$VERSION" != "$TAG" ]; then
+            echo "::error::tag (v$TAG) 与 version.json ($VERSION) 不一致，请改 tag 或先更新清单"
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+
+      - name: 从 Gitee raw 下载 APK
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -e
+          APK="answerlock-v${VERSION}.apk"
+          echo "下载 https://gitee.com/lzp-zl/answerlock/raw/master/${APK}"
+          curl -fsSL --retry 3 --connect-timeout 15 \
+            -o "$APK" \
+            "https://gitee.com/lzp-zl/answerlock/raw/master/${APK}?t=${RUN_ID}"
+          ls -l "$APK"
+
+      - name: 校验 sha256（不符就中止发版）
+        env:
+          SHA: ${{ steps.meta.outputs.sha }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          set -e
+          APK="answerlock-v${VERSION}.apk"
+          echo "${SHA}  ${APK}" | sha256sum -c -
+          echo "校验通过：$APK 与清单 sha256 完全一致"
+
+      - name: 写 Release 说明
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          python3 -c "
+          import json
+          d=json.load(open('version.json',encoding='utf-8'))
+          open('release_notes.md','w',encoding='utf-8').write(
+              '答题锁 v'+d['version']+'\n\n'+d.get('notes','')+
+              '\n\n---\n\nAPK SHA-256: '+d['sha256']+'\n'+
+              '大小: '+str(d.get('size',''))+' 字节\n')
+          "
+
+      - name: 建 Release 并上传 APK
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          set -e
+          APK="answerlock-v${VERSION}.apk"
+          # 若同 tag 的 Release 已存在（手动重跑），先删掉旧的再建，避免附件重复
+          gh release delete "v${VERSION}" --yes --cleanup-tag=false 2>/dev/null || true
+          gh release create "v${VERSION}" "$APK" \
+            --title "答题锁 v${VERSION}" \
+            --notes-file release_notes.md \
+            --verify-tag
+          echo "Release 已建：https://github.com/lzp1314/answerlock/releases/tag/v${VERSION}"

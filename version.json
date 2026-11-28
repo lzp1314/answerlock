@@ -1,6 +1,17 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.6.apk",
-  "note": "1) 每次锁必须累计答对 3 道题才放行（原来答对 1 道就过），答错换一道重答、已答对的题不清零；同一轮的 3 道题不会重复，默认也会换着科目出；2) 语文古诗表对齐统编版/人教版小学 1-6 必背篇目（约 110 首），去掉了原表中混入的非篇目；3) 英语按人教版 PEP 三起点重标年级，只从三年级起出题；4) 「历史」「科学」更名为「人文常识」「科学常识」（这两科不是人教版小学教材，属通识类，已如实标注）；5) 升级后年级/科目/间隔原样保留"
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.7/answerlock-v2.7.apk",
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.7/answerlock-v2.7.apk",
+  "apkFallback": [
+    "https://github.com/lzp1314/answerlock/releases/download/v2.7/answerlock-v2.7.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.7.apk"
+  ],
+  "sha256": "bc347e74c2d92021dcc734842d6295461ad3ecf751638244c0102f533a16152b",
+  "md5": "9ae40a473cf370e39275a3696bb4621e",
+  "size": 402805,
+  "notes": "1) App 内直接下载更新，电视不用浏览器也能升；2) 下载后逐字节校验 sha256，防止下到坏包或被拦截；3) Gitee 主地址挂了自动换 GitHub 备用；4) 老电视证书链不全也能连；5) 系统安装器唤不起时提示去文件管理器装",
+  "note": "1) App 内直接下载更新，电视不用浏览器也能升；2) 下载后逐字节校验 sha256，防止下到坏包或被拦截；3) Gitee 主地址挂了自动换 GitHub 备用；4) 老电视证书链不全也能连；5) 系统安装器唤不起时提示去文件管理器装"
 }
