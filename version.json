@@ -1,17 +1,17 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.8/answerlock-v2.8.apk",
-  "versionCode": 19,
-  "versionName": "2.8",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.8/answerlock-v2.8.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.9/answerlock-v2.9.apk",
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.9/answerlock-v2.9.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.8/answerlock-v2.8.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.8.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.9/answerlock-v2.9.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.9.apk"
   ],
-  "sha256": "3ca0710465fd93aa6011aecdade9d3be0fa7d4359811712ff3949b27a771346d",
-  "md5": "c42c77acd2b0c456a463834e74afeda1",
-  "size": 402903,
-  "notes": "修复部分电视上打开设置页输密码时闪退的问题：后台守护服务重复启动时未及时登记，系统判定超时杀掉应用。现已修复，密码、年级、科目等设置全部保留，覆盖安装即可。",
-  "note": "修复部分电视上打开设置页输密码时闪退的问题：后台守护服务重复启动时未及时登记，系统判定超时杀掉应用。现已修复，密码、年级、科目等设置全部保留，覆盖安装即可。"
+  "sha256": "adbff6bc98546fd4c1ffad167b2a459d0ac1fb9ba744e2a581ef837e3072e658",
+  "md5": "4ae012176ba4719496722eaebdbeb1ef",
+  "size": 409813,
+  "notes": "新增看满设定时长自动熄屏：到时弹30秒倒计时，家长输密码可取消，不输就熄屏；熄屏后半小时内开机需输家长密码，超过半小时免密照常答题。新增独立总时长计时，答对题不会清零。设置页时间栏可开关和调时长。",
+  "note": "新增看满设定时长自动熄屏：到时弹30秒倒计时，家长输密码可取消，不输就熄屏；熄屏后半小时内开机需输家长密码，超过半小时免密照常答题。新增独立总时长计时，答对题不会清零。设置页时间栏可开关和调时长。"
 }
