@@ -1,17 +1,17 @@
 {
-  "version": "2.14",
+  "version": "2.15",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.14/answerlock-v2.14.apk",
-  "versionCode": 25,
-  "versionName": "2.14",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.14/answerlock-v2.14.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.15/answerlock-v2.15.apk",
+  "versionCode": 26,
+  "versionName": "2.15",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.15/answerlock-v2.15.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.14/answerlock-v2.14.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.14.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.15/answerlock-v2.15.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.15.apk"
   ],
-  "sha256": "a8045b461056f526bced443b88dd1c44935b60290008f297bea108617a3f3ce6",
-  "md5": "e9868a16898275671d9b24a8b33a5edc",
-  "size": 420399,
-  "notes": "修正扫码输密码界面：二维码和局域网地址统一居中对齐，地址过长时自动换行，不再左右不齐。覆盖安装保留原有设置。",
-  "note": "修正扫码输密码界面：二维码和局域网地址统一居中对齐，地址过长时自动换行，不再左右不齐。覆盖安装保留原有设置。"
+  "sha256": "3e7cc9470f14407ffadd695f25ae6ef967fd54d02f52204a1277977767f9a47b",
+  "md5": "01d063285e00ed71e98406954091b8a8",
+  "size": 420387,
+  "notes": "界面边框加粗：设置页卡片、扫码弹窗二维码卡片统一加粗一档，85 寸等大屏电视上每块区域的边界看得清，不再和背景糊成一片。底色、文字、按钮样式不变；覆盖安装保留原有设置。",
+  "note": "界面边框加粗：设置页卡片、扫码弹窗二维码卡片统一加粗一档，85 寸等大屏电视上每块区域的边界看得清，不再和背景糊成一片。底色、文字、按钮样式不变；覆盖安装保留原有设置。"
 }
