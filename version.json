@@ -1,17 +1,17 @@
 {
-  "version": "2.9",
+  "version": "2.10",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.9/answerlock-v2.9.apk",
-  "versionCode": 20,
-  "versionName": "2.9",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.9/answerlock-v2.9.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.10/answerlock-v2.10.apk",
+  "versionCode": 21,
+  "versionName": "2.10",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.10/answerlock-v2.10.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.9/answerlock-v2.9.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.9.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.10/answerlock-v2.10.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.10.apk"
   ],
-  "sha256": "adbff6bc98546fd4c1ffad167b2a459d0ac1fb9ba744e2a581ef837e3072e658",
-  "md5": "4ae012176ba4719496722eaebdbeb1ef",
-  "size": 409813,
-  "notes": "新增看满设定时长自动熄屏：到时弹30秒倒计时，家长输密码可取消，不输就熄屏；熄屏后半小时内开机需输家长密码，超过半小时免密照常答题。新增独立总时长计时，答对题不会清零。设置页时间栏可开关和调时长。",
-  "note": "新增看满设定时长自动熄屏：到时弹30秒倒计时，家长输密码可取消，不输就熄屏；熄屏后半小时内开机需输家长密码，超过半小时免密照常答题。新增独立总时长计时，答对题不会清零。设置页时间栏可开关和调时长。"
+  "sha256": "80a68266c816f67a95765eb3f36d7a5d3a11411cbc9da7240d9c514167821692",
+  "md5": "6dc17a0529e87a5fc690bdd45d678332",
+  "size": 412002,
+  "notes": "设置页改为进门免密：打开直接进入页面，改配置时才弹密码，输对一次本次全程解锁；退出APP再进来又要密码。检查更新、扫码控制、立即测试保持免密，其余选项均需密码确认。修改密码保留原有流程。",
+  "note": "设置页改为进门免密：打开直接进入页面，改配置时才弹密码，输对一次本次全程解锁；退出APP再进来又要密码。检查更新、扫码控制、立即测试保持免密，其余选项均需密码确认。修改密码保留原有流程。"
 }
