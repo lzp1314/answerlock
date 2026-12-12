@@ -1,17 +1,17 @@
 {
-  "version": "2.13",
+  "version": "2.14",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.13/answerlock-v2.13.apk",
-  "versionCode": 24,
-  "versionName": "2.13",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.13/answerlock-v2.13.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.14/answerlock-v2.14.apk",
+  "versionCode": 25,
+  "versionName": "2.14",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.14/answerlock-v2.14.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.13/answerlock-v2.13.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.13.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.14/answerlock-v2.14.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.14.apk"
   ],
-  "sha256": "187d4419947f704f2781d08bd3ea7c0513db2a1bb35819ad7b4495bfd9558299",
-  "md5": "1a5664a4cc5f162344dc2e67129f9244",
-  "size": 420376,
-  "notes": "修复用微信扫码输入家长密码时提示「缺少确认码」、电视没反应的问题；微信和其他扫码方式现在都能正常确认。同时修复了扫码页面上「确认」按钮偶发不生效的问题。覆盖安装保留原有设置。",
-  "note": "修复用微信扫码输入家长密码时提示「缺少确认码」、电视没反应的问题；微信和其他扫码方式现在都能正常确认。同时修复了扫码页面上「确认」按钮偶发不生效的问题。覆盖安装保留原有设置。"
+  "sha256": "a8045b461056f526bced443b88dd1c44935b60290008f297bea108617a3f3ce6",
+  "md5": "e9868a16898275671d9b24a8b33a5edc",
+  "size": 420399,
+  "notes": "修正扫码输密码界面：二维码和局域网地址统一居中对齐，地址过长时自动换行，不再左右不齐。覆盖安装保留原有设置。",
+  "note": "修正扫码输密码界面：二维码和局域网地址统一居中对齐，地址过长时自动换行，不再左右不齐。覆盖安装保留原有设置。"
 }
