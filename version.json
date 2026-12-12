@@ -1,17 +1,17 @@
 {
-  "version": "2.10",
+  "version": "2.11",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.10/answerlock-v2.10.apk",
-  "versionCode": 21,
-  "versionName": "2.10",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.10/answerlock-v2.10.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.11/answerlock-v2.11.apk",
+  "versionCode": 22,
+  "versionName": "2.11",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.11/answerlock-v2.11.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.10/answerlock-v2.10.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.10.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.11/answerlock-v2.11.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.11.apk"
   ],
-  "sha256": "80a68266c816f67a95765eb3f36d7a5d3a11411cbc9da7240d9c514167821692",
-  "md5": "6dc17a0529e87a5fc690bdd45d678332",
-  "size": 412002,
-  "notes": "设置页改为进门免密：打开直接进入页面，改配置时才弹密码，输对一次本次全程解锁；退出APP再进来又要密码。检查更新、扫码控制、立即测试保持免密，其余选项均需密码确认。修改密码保留原有流程。",
-  "note": "设置页改为进门免密：打开直接进入页面，改配置时才弹密码，输对一次本次全程解锁；退出APP再进来又要密码。检查更新、扫码控制、立即测试保持免密，其余选项均需密码确认。修改密码保留原有流程。"
+  "sha256": "b32edaa25ba1ee8f6be65b727f5ecb48e84789e5600d6656b2e4339f85769db6",
+  "md5": "46216b436c15becd78bed14cdea99a76",
+  "size": 420178,
+  "notes": "所有家长密码界面新增「手机扫码输入 / 确认」：电视上显示二维码，家长在手机上输入并确认，孩子留在电视前看不到密码。修改密码的原密码、新密码、确认新密码三步都支持手机确认。二维码 3 分钟有效、用一次即失效，输错 5 次自动作废；手机和电视需连同一个 Wi-Fi。覆盖安装保留原有设置。",
+  "note": "所有家长密码界面新增「手机扫码输入 / 确认」：电视上显示二维码，家长在手机上输入并确认，孩子留在电视前看不到密码。修改密码的原密码、新密码、确认新密码三步都支持手机确认。二维码 3 分钟有效、用一次即失效，输错 5 次自动作废；手机和电视需连同一个 Wi-Fi。覆盖安装保留原有设置。"
 }
