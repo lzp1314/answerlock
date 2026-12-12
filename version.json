@@ -1,17 +1,17 @@
 {
-  "version": "2.11",
+  "version": "2.12",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.11/answerlock-v2.11.apk",
-  "versionCode": 22,
-  "versionName": "2.11",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.11/answerlock-v2.11.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.12/answerlock-v2.12.apk",
+  "versionCode": 23,
+  "versionName": "2.12",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.12/answerlock-v2.12.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.11/answerlock-v2.11.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.11.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.12/answerlock-v2.12.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.12.apk"
   ],
-  "sha256": "b32edaa25ba1ee8f6be65b727f5ecb48e84789e5600d6656b2e4339f85769db6",
-  "md5": "46216b436c15becd78bed14cdea99a76",
-  "size": 420178,
-  "notes": "所有家长密码界面新增「手机扫码输入 / 确认」：电视上显示二维码，家长在手机上输入并确认，孩子留在电视前看不到密码。修改密码的原密码、新密码、确认新密码三步都支持手机确认。二维码 3 分钟有效、用一次即失效，输错 5 次自动作废；手机和电视需连同一个 Wi-Fi。覆盖安装保留原有设置。",
-  "note": "所有家长密码界面新增「手机扫码输入 / 确认」：电视上显示二维码，家长在手机上输入并确认，孩子留在电视前看不到密码。修改密码的原密码、新密码、确认新密码三步都支持手机确认。二维码 3 分钟有效、用一次即失效，输错 5 次自动作废；手机和电视需连同一个 Wi-Fi。覆盖安装保留原有设置。"
+  "sha256": "03e612fc485126122459f8413843375e85a53f0c609f151b1222b118cb578950",
+  "md5": "3f1797af162d7a828f1f92e28d6af8c0",
+  "size": 420237,
+  "notes": "缩小家长密码页和遥控页的二维码：大屏电视上不再占满大半个屏幕，改成固定大小，不同尺寸电视观感一致；小屏幕也不会撑破界面。扫码功能不变，覆盖安装保留原有设置。",
+  "note": "缩小家长密码页和遥控页的二维码：大屏电视上不再占满大半个屏幕，改成固定大小，不同尺寸电视观感一致；小屏幕也不会撑破界面。扫码功能不变，覆盖安装保留原有设置。"
 }
