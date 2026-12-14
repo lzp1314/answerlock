@@ -1,17 +1,17 @@
 {
-  "version": "2.17",
+  "version": "2.18",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.17/answerlock-v2.17.apk",
-  "versionCode": 28,
-  "versionName": "2.17",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.17/answerlock-v2.17.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.18/answerlock-v2.18.apk",
+  "versionCode": 29,
+  "versionName": "2.18",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.18/answerlock-v2.18.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.17/answerlock-v2.17.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.17.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.18/answerlock-v2.18.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.18.apk"
   ],
-  "sha256": "691260edbc54680fbbe177a68a8985874300d33da59c3c14ae2da0609e62c054",
-  "md5": "563b08e61a7849d48431ad96f368e165",
-  "size": 448217,
-  "notes": "出题按年级加权：当前年级 60%、低一 25%、低二 10%、低三 5%，题目不再混低年级；英语四到六年级补到 60 词以上；题库外置为可分发的数据文件，App 每 24 小时自动检查并热更新，断网或拉取失败照常出题；设置页新增「题库」按钮可看版本与题数。覆盖安装保留原有设置。",
-  "note": "出题按年级加权：当前年级 60%、低一 25%、低二 10%、低三 5%，题目不再混低年级；英语四到六年级补到 60 词以上；题库外置为可分发的数据文件，App 每 24 小时自动检查并热更新，断网或拉取失败照常出题；设置页新增「题库」按钮可看版本与题数。覆盖安装保留原有设置。"
+  "sha256": "f9a67f77aa530df12dec946f36b5eae3994e83897f1ed69a3e27544a79428e26",
+  "md5": "eed413bc72afef9ca416cb4874dbdd13",
+  "size": 449427,
+  "notes": "题库在线更新打通：Gitee 网页读取被内容审核拦成 451，改走官方接口+jsDelivr+GitHub 三路接力，一条不通换下一条；设置页「题库」按钮点了当场联网，显示已是最新/已更新；三条都不通照常出题。题库同步升到 v2。覆盖安装保留原有设置。",
+  "note": "题库在线更新打通：Gitee 网页读取被内容审核拦成 451，改走官方接口+jsDelivr+GitHub 三路接力，一条不通换下一条；设置页「题库」按钮点了当场联网，显示已是最新/已更新；三条都不通照常出题。题库同步升到 v2。覆盖安装保留原有设置。"
 }
