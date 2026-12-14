@@ -1,17 +1,17 @@
 {
-  "version": "2.16",
+  "version": "2.17",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.16/answerlock-v2.16.apk",
-  "versionCode": 27,
-  "versionName": "2.16",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.16/answerlock-v2.16.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.17/answerlock-v2.17.apk",
+  "versionCode": 28,
+  "versionName": "2.17",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.17/answerlock-v2.17.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.16/answerlock-v2.16.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.16.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.17/answerlock-v2.17.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.17.apk"
   ],
-  "sha256": "76968132d191eedd61ee912bf11bd656f5d57042de9c28f9f0dee2f955c14c9b",
-  "md5": "e932583988eabd5db54df1e5f2291f50",
-  "size": 420631,
-  "notes": "扫码弹窗布局修复：左右留白一致、四角恢复圆角，底部「关闭/换一张二维码」不再被裁到屏幕外；二维码按剩余高度自动收放，1080p 电视按键略收紧。覆盖安装保留原有设置。",
-  "note": "扫码弹窗布局修复：左右留白一致、四角恢复圆角，底部「关闭/换一张二维码」不再被裁到屏幕外；二维码按剩余高度自动收放，1080p 电视按键略收紧。覆盖安装保留原有设置。"
+  "sha256": "691260edbc54680fbbe177a68a8985874300d33da59c3c14ae2da0609e62c054",
+  "md5": "563b08e61a7849d48431ad96f368e165",
+  "size": 448217,
+  "notes": "出题按年级加权：当前年级 60%、低一 25%、低二 10%、低三 5%，题目不再混低年级；英语四到六年级补到 60 词以上；题库外置为可分发的数据文件，App 每 24 小时自动检查并热更新，断网或拉取失败照常出题；设置页新增「题库」按钮可看版本与题数。覆盖安装保留原有设置。",
+  "note": "出题按年级加权：当前年级 60%、低一 25%、低二 10%、低三 5%，题目不再混低年级；英语四到六年级补到 60 词以上；题库外置为可分发的数据文件，App 每 24 小时自动检查并热更新，断网或拉取失败照常出题；设置页新增「题库」按钮可看版本与题数。覆盖安装保留原有设置。"
 }
