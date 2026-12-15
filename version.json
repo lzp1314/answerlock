@@ -1,17 +1,17 @@
 {
-  "version": "2.18",
+  "version": "2.19",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.18/answerlock-v2.18.apk",
-  "versionCode": 29,
-  "versionName": "2.18",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.18/answerlock-v2.18.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.19/answerlock-v2.19.apk",
+  "versionCode": 30,
+  "versionName": "2.19",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.19/answerlock-v2.19.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.18/answerlock-v2.18.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.18.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.19/answerlock-v2.19.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.19.apk"
   ],
-  "sha256": "f9a67f77aa530df12dec946f36b5eae3994e83897f1ed69a3e27544a79428e26",
-  "md5": "eed413bc72afef9ca416cb4874dbdd13",
-  "size": 449427,
-  "notes": "题库在线更新打通：Gitee 网页读取被内容审核拦成 451，改走官方接口+jsDelivr+GitHub 三路接力，一条不通换下一条；设置页「题库」按钮点了当场联网，显示已是最新/已更新；三条都不通照常出题。题库同步升到 v2。覆盖安装保留原有设置。",
-  "note": "题库在线更新打通：Gitee 网页读取被内容审核拦成 451，改走官方接口+jsDelivr+GitHub 三路接力，一条不通换下一条；设置页「题库」按钮点了当场联网，显示已是最新/已更新；三条都不通照常出题。题库同步升到 v2。覆盖安装保留原有设置。"
+  "sha256": "2662f7584e9d46319afc5a9402a4acda2a976d65cdb3b329619cb264116a959c",
+  "md5": "adce349977c0a5df55f402e53cc9a434",
+  "size": 452392,
+  "notes": "设置页按功能分卡片：常用操作 / 题库与更新 / 手机遥控 / 常驻与权限 / 诊断五张卡，年级、题目、时间页也各成卡；「题库」改名「在线更新题库」。覆盖安装保留原有设置。",
+  "note": "设置页按功能分卡片：常用操作 / 题库与更新 / 手机遥控 / 常驻与权限 / 诊断五张卡，年级、题目、时间页也各成卡；「题库」改名「在线更新题库」。覆盖安装保留原有设置。"
 }
