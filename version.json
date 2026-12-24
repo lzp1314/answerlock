@@ -1,17 +1,17 @@
 {
-  "version": "2.20",
+  "version": "2.21",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.20/answerlock-v2.20.apk",
-  "versionCode": 31,
-  "versionName": "2.20",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.20/answerlock-v2.20.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.21/answerlock-v2.21.apk",
+  "versionCode": 32,
+  "versionName": "2.21",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.21/answerlock-v2.21.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.20/answerlock-v2.20.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.20.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.21/answerlock-v2.21.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.21.apk"
   ],
-  "sha256": "2b1c566555f0c28cfc52f91f686d710744b12213e77397e413730c2ed3995644",
-  "md5": "56e521bb221e9842541fc8773ea67a63",
-  "size": 456279,
-  "notes": "设置页改为可折叠板块：一次只展开一块，默认展开常用操作，其余收成标题行；「题库与更新」收起时标题右侧显示状态（已最新 v2 / 还没检查 / 上次检查失败），展开后显示整句并带检查时间；检查结果细分更新/已最新/全部不通并记在本机。覆盖安装保留原有设置。",
-  "note": "设置页改为可折叠板块：一次只展开一块，默认展开常用操作，其余收成标题行；「题库与更新」收起时标题右侧显示状态（已最新 v2 / 还没检查 / 上次检查失败），展开后显示整句并带检查时间；检查结果细分更新/已最新/全部不通并记在本机。覆盖安装保留原有设置。"
+  "sha256": "9d4846a191856c524a98fe4055f7b111e8f3d1960385a9161d0cdae9adf117c3",
+  "md5": "bfbd1f18de73fbf66c3695098943189f",
+  "size": 456295,
+  "notes": "守护每天自动检查题库：电视长期不重启也能自动拉到新题库（24 小时最多联网一次），有新题静默换上；不弹通知、断网照常出题；覆盖安装保留原有设置。",
+  "note": "守护每天自动检查题库：电视长期不重启也能自动拉到新题库（24 小时最多联网一次），有新题静默换上；不弹通知、断网照常出题；覆盖安装保留原有设置。"
 }
