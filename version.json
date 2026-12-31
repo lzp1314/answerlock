@@ -1,17 +1,17 @@
 {
-  "version": "2.23",
+  "version": "2.25",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.23/answerlock-v2.23.apk",
-  "versionCode": 34,
-  "versionName": "2.23",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.23/answerlock-v2.23.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.25/answerlock-v2.25.apk",
+  "versionCode": 36,
+  "versionName": "2.25",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.25/answerlock-v2.25.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.23/answerlock-v2.23.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.23.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.25/answerlock-v2.25.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.25.apk"
   ],
-  "sha256": "09198b3dd97a8b90972dd2d1db9e40df1d0bdfd2465ea1dc86fa7c4faa8382d4",
-  "md5": "ee19e2441de49d23fef609ddcba0c341",
-  "size": 460979,
-  "notes": "修好看满时长跨待机累计导致提前熄屏；计时异常不再停摆，守护加停跳看门狗；诊断改落盘日志。",
-  "note": "修好看满时长跨待机累计导致提前熄屏；计时异常不再停摆，守护加停跳看门狗；诊断改落盘日志。"
+  "sha256": "13c06cd75b5c7fe3a16c94a2a536c96287b244d3ba7371ec6f4bfdfb27de5a40",
+  "md5": "a714062579208f1d24d51cf8a2b0079a",
+  "size": 461003,
+  "notes": "看满累计改为离开超 1 小时才清零（短时待机接着累计）；看满熄屏后的密码门从 30 分钟延长到 90 分钟；看满时长设置、答题间隔、倒计时照旧。",
+  "note": "看满累计改为离开超 1 小时才清零（短时待机接着累计）；看满熄屏后的密码门从 30 分钟延长到 90 分钟；看满时长设置、答题间隔、倒计时照旧。"
 }
