@@ -1,17 +1,17 @@
 {
-  "version": "2.22",
+  "version": "2.23",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.22/answerlock-v2.22.apk",
-  "versionCode": 33,
-  "versionName": "2.22",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.22/answerlock-v2.22.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.23/answerlock-v2.23.apk",
+  "versionCode": 34,
+  "versionName": "2.23",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.23/answerlock-v2.23.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.22/answerlock-v2.22.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.22.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.23/answerlock-v2.23.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.23.apk"
   ],
-  "sha256": "018a0ad76fbec79bcfbf6f30430b5010829dcdade83795481e82b77b859ecca2",
-  "md5": "2e744bbd2a9a868aca17a7375227941e",
-  "size": 458846,
-  "notes": "设置页焦点移到哪个入口就切到哪一页，不用再按 OK；修好调完自动熄屏和备份后的焦点乱跑，从密码框或系统设置页回来不再甩走；题目、计时、锁屏、题库更新照旧，覆盖安装保留原有设置。",
-  "note": "设置页焦点移到哪个入口就切到哪一页，不用再按 OK；修好调完自动熄屏和备份后的焦点乱跑，从密码框或系统设置页回来不再甩走；题目、计时、锁屏、题库更新照旧，覆盖安装保留原有设置。"
+  "sha256": "09198b3dd97a8b90972dd2d1db9e40df1d0bdfd2465ea1dc86fa7c4faa8382d4",
+  "md5": "ee19e2441de49d23fef609ddcba0c341",
+  "size": 460979,
+  "notes": "修好看满时长跨待机累计导致提前熄屏；计时异常不再停摆，守护加停跳看门狗；诊断改落盘日志。",
+  "note": "修好看满时长跨待机累计导致提前熄屏；计时异常不再停摆，守护加停跳看门狗；诊断改落盘日志。"
 }
