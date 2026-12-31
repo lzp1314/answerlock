@@ -1,17 +1,17 @@
 {
-  "version": "2.25",
+  "version": "2.26",
   "minVersion": "1.0",
-  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.25/answerlock-v2.25.apk",
-  "versionCode": 36,
-  "versionName": "2.25",
-  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.25/answerlock-v2.25.apk",
+  "url": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.26/answerlock-v2.26.apk",
+  "versionCode": 37,
+  "versionName": "2.26",
+  "apk": "https://gitee.com/lzp-zl/answerlock/releases/download/v2.26/answerlock-v2.26.apk",
   "apkFallback": [
-    "https://github.com/lzp1314/answerlock/releases/download/v2.25/answerlock-v2.25.apk",
-    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.25.apk"
+    "https://github.com/lzp1314/answerlock/releases/download/v2.26/answerlock-v2.26.apk",
+    "https://gitee.com/lzp-zl/answerlock/raw/master/answerlock-v2.26.apk"
   ],
-  "sha256": "13c06cd75b5c7fe3a16c94a2a536c96287b244d3ba7371ec6f4bfdfb27de5a40",
-  "md5": "a714062579208f1d24d51cf8a2b0079a",
-  "size": 461003,
-  "notes": "看满累计改为离开超 1 小时才清零（短时待机接着累计）；看满熄屏后的密码门从 30 分钟延长到 90 分钟；看满时长设置、答题间隔、倒计时照旧。",
-  "note": "看满累计改为离开超 1 小时才清零（短时待机接着累计）；看满熄屏后的密码门从 30 分钟延长到 90 分钟；看满时长设置、答题间隔、倒计时照旧。"
+  "sha256": "4af12c35a50571f36876242e66209908135655f6a54cabbf30130f15c35d8793",
+  "md5": "f44eb951f2112e4ee673f46e1a939ef6",
+  "size": 461669,
+  "notes": "看满熄屏后的密码门时长可在设置里选（15/30/60/90/120 分钟，默认 90）；密码门提示与诊断日志跟着设置显示；看满时长、答题间隔、题库照旧。",
+  "note": "看满熄屏后的密码门时长可在设置里选（15/30/60/90/120 分钟，默认 90）；密码门提示与诊断日志跟着设置显示；看满时长、答题间隔、题库照旧。"
 }
